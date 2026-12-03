@@ -98,7 +98,7 @@ Daha küçük çalışmalar: **python-kodlar**, Python öğrenirken yazdığım 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/yusufak34/"><img src="https://img.shields.io/badge/LinkedIn-yusufak34-161B3A?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=0F1424" alt="LinkedIn"></a>
-<a href="mailto:akyusuf345@gmail.com"><img src="https://img.shields.io/badge/E--posta-akyusuf345%40gmail.com-161B3A?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=0F1424" alt="E-posta"></a>
+<a href="https://www.linkedin.com/in/yusufak34/"><img src="https://img.shields.io/badge/LinkedIn-161B3A?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"></a>
+<a href="mailto:akyusuf345@gmail.com"><img src="https://img.shields.io/badge/E--posta-161B3A?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="E-posta"></a>
 
 </div>
